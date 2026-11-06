@@ -31,3 +31,10 @@ idir
 
 test.local.conf
 .kotlin
+
+# Java heap dumps
+*.hprof
+
+# Android release binaries
+*.aab
+*.apk

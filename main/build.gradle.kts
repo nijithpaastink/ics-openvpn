@@ -1,3 +1,8 @@
+/*
+ * Copyright (c) 2012-2026 Arne Schwabe
+ * Distributed under the GNU GPL v2 with additional terms. For full terms see the file doc/LICENSE.txt
+ */
+
 import com.android.build.gradle.api.ApplicationVariant
 
 /*
@@ -23,13 +28,17 @@ android {
     ndkVersion = "29.0.14206865"
 
     defaultConfig {
-        minSdk = 21
-        targetSdk = 36
+        minSdk = 23
+        targetSdk = 37
         //targetSdkPreview = "UpsideDownCake"
         versionCode = 219
         versionName = "0.7.64"
         externalNativeBuild {
             cmake {
+                arguments += listOf(
+                    "-DSWIG_EXECUTABLE=/home/skyuser/.local/bin/swig",
+                    "-DSWIG_DIR=/home/skyuser/.local/usr/share/swig4.1"
+                )
                 //arguments+= "-DCMAKE_VERBOSE_MAKEFILE=1"
             }
         }
@@ -139,8 +148,8 @@ android {
     }
 
     compileOptions {
-        targetCompatibility = JavaVersion.VERSION_17
-        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_25
+        sourceCompatibility = JavaVersion.VERSION_25
     }
 
     splits {

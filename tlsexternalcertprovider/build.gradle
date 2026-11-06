@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2012-2018 Arne Schwabe
+ * Copyright (c) 2012-2026 Arne Schwabe
  * Distributed under the GNU GPL v2 with additional terms. For full terms see the file doc/LICENSE.txt
  */
 
@@ -8,12 +8,12 @@ plugins {
 }
 
 android {
-    compileSdkVersion 34
+    compileSdkVersion 37
 
     defaultConfig {
         applicationId "de.blinkt.externalcertprovider"
         minSdkVersion 21
-        targetSdkVersion 34
+        targetSdkVersion 37
         versionCode 1
         versionName "1.0"
 
@@ -29,8 +29,8 @@ android {
     }
 
     compileOptions {
-        targetCompatibility 1.8
-        sourceCompatibility 1.8
+        targetCompatibility 17
+        sourceCompatibility 17
     }
     lint {
         abortOnError false
